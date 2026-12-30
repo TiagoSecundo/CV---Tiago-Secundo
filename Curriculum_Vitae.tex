@@ -113,7 +113,7 @@
 \newcommand{\resumeProjectHeading}[2]{
     \item
     \begin{tabular*}{\textwidth}{l@{\extracolsep{\fill}}r}
-      #1 & {\color{dark-grey}} \\
+      #1 & {\color{dark-grey}\small #2} \\
     \end{tabular*}\vspace{-4pt}
 }
 
@@ -149,11 +149,25 @@
 
 %-----------EXPERIENCE-----------
 
-\section{EXPERIENCIA}
+\section{EXPERIÊNCIA}
   \resumeSubHeadingListStart
+
+    \resumeSubheading
+      {PRODEMGE}{Out. 2026 -- Atual}
+      {Estagiário de Desenvolvimento de Sistemas}{Remoto -- MG}
+      \resumeItemListStart
+        \resumeItem{Desenvolvimento e manutenção de funcionalidades de sistemas corporativos utilizando \textbf{Java 17} e \textbf{Spring Boot}, com foco em regras de negócio, integração de sistemas e evolução de aplicações legadas.}
+        \resumeItem{Implementação e manutenção de \textbf{APIs REST} e componentes de back-end, utilizando \textbf{Spring Data JPA} e \textbf{Hibernate} para acesso a dados.}
+        \resumeItem{Elaboração e manutenção de consultas \textbf{SQL} em bancos de dados \textbf{Oracle} e \textbf{IBM Db2}, incluindo análise de regras de negócio e mapeamento de entidades.}
+        \resumeItem{Refatoração e unificação de módulos, adequação de repositórios e serviços, com foco em padronização, legibilidade e manutenção do código.}
+        \resumeItem{Elaboração de \textbf{testes unitários com JUnit e Mockito}, realização de testes funcionais e validação de APIs com \textbf{Swagger} e \textbf{Postman}.}
+        \resumeItem{Elaboração e revisão de documentos de \textbf{especificação de requisitos}, análise de demandas técnicas e investigação de falhas por meio de depuração e análise de logs.}
+        \resumeItem{Versionamento e colaboração em equipe com \textbf{Git} e \textbf{SourceTree}, utilizando Maven e IDEs como Eclipse e IntelliJ IDEA.}
+      \resumeItemListEnd
+
       \resumeSubheading
   {GAFIT}{Outubro. 2025 -- Março 2026}
-  {Estagiário de Desenvolvimento}{Diamantina, MG}
+  {Estagiário de Desenvolvimento}{Remoto, MG}
   \resumeItemListStart
       \resumeItem{Desenvolvimento e manutenção de \textbf{Chat Bot} utilizando \textbf{Node.js} com o framework \textbf{AdonisJS}, seguindo arquitetura \textbf{MVC}.}
     \resumeItem{Implementação de \textbf{APIs RESTful} para automação de interações e integração com serviços externos.}
@@ -176,8 +190,8 @@
       \resumeItemListEnd
 
       \resumeSubheading
-  {IPSEMG - Instituto de Previdência dos Servidores do Estado de Minas Gerais}{Julho 2025 -- Outubro. 2025}
-  {Estagiário de TI}{Minas Gerais, MG}
+  {\shortstack[l]{IPSEMG -- Instituto de Previdência dos\\Servidores do Estado de Minas Gerais}}{Julho 2025 -- Outubro. 2025}
+  {Estagiário de TI}{Diamantina, MG}
   \resumeItemListStart
     \resumeItem{Prestação de \textbf{suporte técnico} a usuários, atuando na resolução de problemas relacionados a sistemas e infraestrutura de \textbf{TIC}.}
     \resumeItem{Intermediação entre \textbf{setores internos} e \textbf{empresas terceirizadas}, auxiliando na comunicação e resolução de demandas técnicas.}
@@ -188,7 +202,7 @@
   \resumeItemListEnd
 
   \resumeSubheading
-  {Empresa Júnior Next Step}{Período (ex: Jan. 2024 -- Dez. 2024)}
+  {Empresa Júnior Next Step}{Período Jan. 2024 -- Dez. 2024}
   {Diretor de Marketing e Comercial}{Diamantina, MG}
   \resumeItemListStart
     \resumeItem{Atuação estratégica nas áreas de \textbf{marketing} e \textbf{comercial}, com foco em \textbf{análise de dados} e \textbf{prospecção de clientes}.}
@@ -200,7 +214,7 @@
   \resumeItemListEnd
 
   \resumeSubheading
-  {Empresa Júnior Next Step}{Período (ex: Jan. 2023 -- Dez. 2023)}
+  {Empresa Júnior Next Step}{Período Abril. 2023 -- Dez. 2023}
   {Gerente Comercial}{Diamantina, MG}
   \resumeItemListStart
     \resumeItem{Gestão do \textbf{ciclo de vida dos projetos}, desde o fechamento com o cliente até o \textbf{pós-entrega}.}
@@ -257,17 +271,35 @@
 
 
 %-----------EDUCATION-----------
-\section {EDUCAÇÂO}
+\section{EDUCAÇÃO}
   \resumeSubHeadingListStart
     \resumeSubheading
-      {Universidade Federal dos Vales Jequitinhonha e Mucuri - UFVJM}{Out. 2022 -- Jul. 2027}
-      {Bacharel em Sistemas de Informação}{Diamantina, MG}
+      {\shortstack[l]{Universidade Federal dos Vales do\\Jequitinhonha e Mucuri (UFVJM)}}{Out. 2022 -- Dez. 2027 (prev.)}
+      {Bacharelado em Sistemas de Informação (9º período)}{Diamantina, MG}
       
       	\resumeItemListStart
-    	\resumeItem{\textbf{Engenharia de Software:} Programação Orientada a Objetos, Engenharia Web, Banco de Dados, Testes e Qualidade de Software.}
-        \resumeItem{\textbf{Fundamentos:} Algoritmos e Estruturas de Dados Avançados, Inteligência Artificial, Sistemas Operacionais, Redes de Computadores.}
-        \resumeItem{\textbf{Negócios e Decisão:} Gestão de Sistemas de Informação, Sistemas de Apoio à Decisão, Pesquisa Operacional, Empreendedorismo.}
+    	\resumeItem{\textbf{Engenharia de Software:} Programação Orientada a Objetos, Engenharia Web, Banco de Dados, Testes e Qualidade de Software, Segurança e Auditória de Sistemas de Informação.}
+        \resumeItem{\textbf{Fundamentos:} Algoritmos e Estruturas de Dados Avançados, Inteligência Artificial, Sistemas Operacionais, Redes de Computadores, Sistemas Distribuidos.}
+        \resumeItem{\textbf{Negócios e Decisão:} Gestão de Sistemas de Informação, Sistemas de Apoio à Decisão, Pesquisa Operacional, Empreendedorismo, Gerenciamento de Processo de Software.}
         \resumeItemListEnd
+  \resumeSubHeadingListEnd
+
+  %-----------CERTIFICATIONS-----------
+\section{CURSOS E CERTIFICAÇÕES}
+  \resumeSubHeadingListStart
+
+    \resumeProjectHeading
+      {\textbf{Java COMPLETO -- Programação Orientada a Objetos}}{Udemy}
+      \resumeItemListStart
+        \resumeItem{Curso ministrado por Nelio Alves, com foco em Java, Programação Orientada a Objetos, coleções, generics, expressões lambda, tratamento de exceções e persistência de dados.}
+      \resumeItemListEnd
+
+    \resumeProjectHeading
+      {\textbf{Desenvolvimento de APIs REST com Java e Spring Boot}}{Udemy}
+      \resumeItemListStart
+        \resumeItem{Curso da Erudio, com foco no desenvolvimento de APIs RESTful, arquitetura em camadas, integração com bancos de dados, segurança e boas práticas de desenvolvimento back-end.}
+      \resumeItemListEnd
+
   \resumeSubHeadingListEnd
 
 
@@ -276,25 +308,31 @@
 \section{COMPETÊNCIAS TÉCNICAS}
  \begin{itemize}[leftmargin=0.15in, label={}]
     \small{\item{
-     \textbf{Linguagens de Programação}{: Java (8, 17, 21), JavaScript (Node.js), Python, SQL, HTML5, CSS3, Bash/Shell Script.} \\
+     \textbf{Linguagens}{: Java (8, 17, 21), JavaScript, Python, SQL, HTML5, CSS3, Bash/Shell Script.} \\
      \vspace{2pt}
-     
-     \textbf{Frameworks e Tecnologias}{: Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, AdonisJS (Node.js), Lucid ORM, JWT, Maven.} \\
+
+     \textbf{Frameworks e Tecnologias}{: Spring Boot 3, Spring Security, Spring Data JPA, Hibernate, Node.js, AdonisJS, Lucid ORM, Vue.js, JWT, Lombok, Maven.} \\
      \vspace{2pt}
-     
-     \textbf{Desenvolvimento Back-end}{: APIs RESTful, Arquitetura MVC, Arquitetura em Camadas, Validação de Dados, Middlewares, Autenticação e Autorização.} \\
+
+     \textbf{Desenvolvimento Back-end}{: APIs RESTful, Arquitetura MVC, Arquitetura em Camadas, Integração de Sistemas, Manutenção de Sistemas Legados, Validação de Dados, Middlewares, Autenticação e Autorização.} \\
      \vspace{2pt}
-     
-     \textbf{Banco de Dados}{: PostgreSQL, MySQL, SQL Server, H2, NoSQL, Modelagem Relacional (MER/DER), Persistência com ORM.} \\
+
+     \textbf{Banco de Dados}{: Oracle Database, IBM Db2, PostgreSQL, MySQL, SQL Server, H2, NoSQL, SQL, Modelagem Relacional (MER/DER), Mapeamento Objeto-Relacional (ORM).} \\
      \vspace{2pt}
-     
-     \textbf{DevOps e Ferramentas}{: Docker, Git, GitHub, Linux (Ubuntu/WSL2), DBeaver, Postman, IntelliJ IDEA, VS Code.} \\
+
+     \textbf{Testes e Qualidade de Software}{: JUnit, Mockito, Testes Unitários e Funcionais, Testes de APIs, Depuração, Análise de Logs, Tratamento de Exceções, Refatoração e Boas Práticas de Código.} \\
      \vspace{2pt}
-     
-     \textbf{Testes e Qualidade}{: Validação de APIs, Tratamento de Erros, Boas Práticas de Código, Padronização de Projetos.} \\
+
+     \textbf{DevOps e Versionamento}{: Git, GitHub, SourceTree, Branches, Merge, Rebase, Docker, Linux (Ubuntu/WSL2), Build com Maven e Deploy de Aplicações.} \\
      \vspace{2pt}
-     
-     \textbf{Metodologias e Conceitos}{: Programação Orientada a Objetos (POO), Design Patterns, Scrum, Kanban, Análise de Requisitos, UML.}
+
+     \textbf{Ferramentas de Desenvolvimento}{: IntelliJ IDEA, Eclipse, VS Code, DBeaver, Postman, Swagger/OpenAPI, pnpm, NVM.} \\
+     \vspace{2pt}
+
+     \textbf{Engenharia de Software}{: Programação Orientada a Objetos (POO), Design Patterns, Scrum, Kanban, Levantamento e Especificação de Requisitos, UML, Documentação Técnica.} \\
+     \vspace{2pt}
+
+     \textbf{Análise de Dados e Gestão}{: Power BI, Excel, Trello, Gestão de Backlog e Análise de Indicadores.}
     }}
  \end{itemize}
 
